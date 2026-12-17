@@ -34,3 +34,8 @@ console.log(x+=2)//20
 console.log(x-=2)//20-2=18
 console.log(x*=1)//18*1=18
 console.log(x/=6)//18/6=3
+
+//Ternary operator
+let age1 = 21;
+let result = age >= 18 ? "Eligible" : "Not Eligible";
+console.log(result);
