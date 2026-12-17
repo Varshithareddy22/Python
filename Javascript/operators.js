@@ -27,3 +27,10 @@ let age = 21
 console.log(age>18 && age<25)//true
 console.log(age||18)//21
 console.log(age != 25)//true
+
+///Assignment operator
+let x=18
+console.log(x+=2)//20
+console.log(x-=2)//20-2=18
+console.log(x*=1)//18*1=18
+console.log(x/=6)//18/6=3
