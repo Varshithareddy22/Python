@@ -8,5 +8,5 @@ let result1 = Number(age1);
 console.log(result1);
 
 //type coercion : js automatically converts one datatype into another
-console.log("5"+2)//52 "2 became string here"
-console.log("5"-2)
+console.log("5"+2)//output:52 "2 number became string here"
+console.log("5"-2)//output:3  "here 5 string became number"
